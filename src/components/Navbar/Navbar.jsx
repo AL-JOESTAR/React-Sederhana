@@ -6,9 +6,9 @@ function Navbar () {
         <nav className="navbar">
             <h1 className="logo">LOGO</h1>
             <ul className="nav-links">
-                {/* <li><Link to='/'>Home</Link></li>
-                <li><Link to='/about'>About</Link></li>
-                <li><Link to='/Contact'>Contact</Link></li> */}
+                <li>Home</li>
+                <li>Contact</li>
+                <li>About</li>
             </ul>
         </nav>
     )

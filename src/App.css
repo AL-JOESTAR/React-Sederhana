@@ -1,6 +1,6 @@
 body {
   margin: 0;
-  background-color: #233d4d;
+  background-color: grey;
 }
 
 .container1 {
@@ -25,11 +25,11 @@ body {
 }
 
 .box1 h1 {
- color: #fe7f2d;
+ color: #0F172A;
 }
 
 .box1 p {
- color: #fe7f2d;
+ color: #0F172A;
 }
 .box2 {
   width: 600px;
@@ -60,7 +60,7 @@ body {
 }
 
 .box3 p {
-  color: #fe7f2d;
+  color: #0F172A;
 }
 
 .container2 {
